@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-ink font-body antialiased selection:bg-panel-yellow selection:text-ink;
+  }
+}
+
+@layer utilities {
+  .shadow-brutal-sm {
+    box-shadow: 3px 3px 0px #111111;
+  }
+  .shadow-brutal {
+    box-shadow: 4px 4px 0px #111111;
+  }
+  .shadow-brutal-lg {
+    box-shadow: 6px 6px 0px #111111;
+  }
+  .brutal-interactive {
+    @apply transition-all duration-state-change ease-state-change;
+  }
+  .brutal-interactive:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #111111;
+  }
+  .brutal-interactive:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #111111;
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

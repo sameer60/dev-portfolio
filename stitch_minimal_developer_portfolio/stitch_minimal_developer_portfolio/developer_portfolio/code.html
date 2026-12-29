@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadia Okafor — Systems &amp; Product Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ink': '#111111',
+        'paper': '#F6F6EE',
+        'panel-yellow': '#FEF9C3',
+        'on-panel-yellow': '#111111',
+        'panel-mint': '#86EFAC',
+        'on-panel-mint': '#111111',
+        'panel-coral': '#D9F99D',
+        'on-panel-coral': '#111111',
+        'panel-lavender': '#E2E8D5',
+        'on-panel-lavender': '#111111',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#3F6212',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#436648',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4EDC6',
+        'light-on-secondary-container': '#2C4E32',
+        'light-tertiary': '#3F6212',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BEF264',
+        'light-on-tertiary-container': '#1A2E05',
+        'light-error': '#365314',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#ECFCCB',
+        'light-on-error-container': '#1A2E05',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#A9D0AB',
+        'dark-on-secondary': '#14371D',
+        'dark-secondary-container': '#2E5134',
+        'dark-on-secondary-container': '#9BC29D',
+        'dark-tertiary': '#BEF264',
+        'dark-on-tertiary': '#1A2E05',
+        'dark-tertiary-container': '#3F6212',
+        'dark-on-tertiary-container': '#ECFCCB',
+        'dark-error': '#D9F99D',
+        'dark-on-error': '#1A2E05',
+        'dark-error-container': '#365314',
+        'dark-on-error-container': '#ECFCCB',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '0px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['68px', { lineHeight: '72px', letterSpacing: '-2.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'row-hover': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'row-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'row-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .shadow-brutal-sm { box-shadow: 3px 3px 0px #111111; }
+    .shadow-brutal { box-shadow: 4px 4px 0px #111111; }
+    .shadow-brutal-lg { box-shadow: 6px 6px 0px #111111; }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink antialiased selection:bg-panel-yellow selection:text-ink">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Neobrutalist Top Header -->
+    <header class="w-full border-b-2 border-ink bg-paper">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="inline-block border-2 border-ink bg-panel-yellow text-on-panel-yellow shadow-brutal-sm px-gutter-md py-gutter-xs font-title text-title-md transition-transform duration-state-change ease-state-change hover:translate-x-0.5 hover:translate-y-0.5">
+          Nadia Okafor
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-sm border-2 border-ink bg-panel-mint text-on-panel-mint px-gutter-md py-gutter-xs">
+          <!-- COMPONENT: badge-dot -->
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for select advisory" class="inline-block w-3 h-3 rounded-full border-2 border-ink bg-success"></span>
+          <span class="font-mono text-mono-sm text-ink">Available for Q1 advisory</span>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-lg">
+          <a href="#work" class="font-label text-label-lg text-ink hover:bg-panel-yellow px-gutter-xs py-gutter-xs transition-colors duration-state-change ease-state-change">Work</a>
+          <a href="#about" class="font-label text-label-lg text-ink hover:bg-panel-mint px-gutter-xs py-gutter-xs transition-colors duration-state-change ease-state-change">About</a>
+          <a href="#experience" class="font-label text-label-lg text-ink hover:bg-panel-lavender px-gutter-xs py-gutter-xs transition-colors duration-state-change ease-state-change">Experience</a>
+          <a href="#contact" class="font-label text-label-lg text-ink hover:bg-panel-coral px-gutter-xs py-gutter-xs transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Opening Neobrutalist Manifesto Hero -->
+      <section class="w-full border-b-2 border-ink bg-paper">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-start gap-gutter-lg max-w-4xl">
+            <span class="inline-block border-2 border-ink bg-panel-lavender text-on-panel-lavender px-gutter-md py-gutter-xs font-mono text-mono-sm uppercase shadow-brutal-sm">
+              // Systems &amp; Product Engineer · Zurich
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-ink text-balance">Systems engineer building quiet, resilient software.</h1>
+          </div>
+
+          <div class="border-2 border-ink bg-light-surface-container-lowest shadow-brutal-lg p-gutter-xl flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink text-pretty max-w-prose">Distributed storage engines, low-latency developer tooling, and accessible web interfaces.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-sm border-2 border-ink bg-panel-mint text-on-panel-mint shadow-brutal px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:translate-x-0.5 hover:translate-y-0.5">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+
+              <!-- COMPONENT: button-primary -->
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-sm border-2 border-ink bg-light-primary text-light-on-primary shadow-brutal px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:translate-x-0.5 hover:translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Get in touch</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Work Multi-Hue Card Grid -->
+      <section id="work" class="w-full border-b-2 border-ink bg-paper">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex items-center gap-gutter-md">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink">Selected work</h2>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-sm border-2 border-ink bg-panel-yellow text-on-panel-yellow px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums shadow-brutal-sm">
+                <span data-design-text-token="mono-md">4</span>
+              </span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Click a card for architecture notes</span>
+          </div>
+
+          <!-- COMPONENT: list-interactive -->
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-start">
+            <!-- Project 1 -->
+            <li class="border-2 border-ink bg-panel-yellow shadow-brutal">
+              <button type="button" aria-expanded="false" aria-controls="project-detail-1" onclick="toggleProject(&#39;project-detail-1&#39;, this)" class="w-full text-left group p-gutter-xl flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="mono-md" class="inline-block border-2 border-ink bg-paper text-ink px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">Rust · 2025</span>
+                  <span class="material-symbols-outlined text-title-lg text-ink transition-transform duration-row-hover ease-row-hover group-hover:translate-x-1" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-panel-yellow">Kestrel Query Engine</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-panel-yellow text-pretty">Embedded columnar SQL engine with zero-copy Arrow IPC streaming.</span>
+              </button>
+              <div id="project-detail-1" hidden class="border-t-2 border-ink bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Outcome</span>
+                  <p class="font-mono text-mono-md text-ink mt-gutter-xs tabular-nums">3.8x faster cold scans on 120M-row Parquet datasets</p>
+                </div>
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Architecture</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">Designed a vectorized execution pipeline with predicate pushdown and custom memory arena pooling to eliminate per-batch allocations.</p>
+                </div>
+                <div>
+                  <a href="../project-details/ProjectDetails.html" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-panel-yellow text-ink px-gutter-md py-gutter-xs font-label text-label-lg shadow-brutal-sm">
+                    <span>Read case study</span>
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Project 2 -->
+            <li class="border-2 border-ink bg-panel-mint shadow-brutal">
+              <button type="button" aria-expanded="false" aria-controls="project-detail-2" onclick="toggleProject(&#39;project-detail-2&#39;, this)" class="w-full text-left group p-gutter-xl flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="mono-md" class="inline-block border-2 border-ink bg-paper text-ink px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">TypeScript · 2024</span>
+                  <span class="material-symbols-outlined text-title-lg text-ink transition-transform duration-row-hover ease-row-hover group-hover:translate-x-1" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-panel-mint">Loom Trace Inspector</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-panel-mint text-pretty">Browser-based flamegraph and OpenTelemetry span diffing workbench.</span>
+              </button>
+              <div id="project-detail-2" hidden class="border-t-2 border-ink bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Outcome</span>
+                  <p class="font-mono text-mono-md text-ink mt-gutter-xs tabular-nums">60fps canvas rendering for 250k+ spans</p>
+                </div>
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Architecture</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">Built a WebAssembly interval tree index paired with a WebGL2 instanced renderer for instant zoom and critical-path highlighting.</p>
+                </div>
+                <div>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-panel-mint text-ink px-gutter-md py-gutter-xs font-label text-label-lg shadow-brutal-sm">
+                    <span>Repository</span>
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Project 3 -->
+            <li class="border-2 border-ink bg-panel-lavender shadow-brutal">
+              <button type="button" aria-expanded="false" aria-controls="project-detail-3" onclick="toggleProject(&#39;project-detail-3&#39;, this)" class="w-full text-left group p-gutter-xl flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="mono-md" class="inline-block border-2 border-ink bg-paper text-ink px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">Go · 2023</span>
+                  <span class="material-symbols-outlined text-title-lg text-ink transition-transform duration-row-hover ease-row-hover group-hover:translate-x-1" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-panel-lavender">Drift Config Sync</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-panel-lavender text-pretty">Deterministic CRDT key-value store for multi-region edge workers.</span>
+              </button>
+              <div id="project-detail-3" hidden class="border-t-2 border-ink bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Outcome</span>
+                  <p class="font-mono text-mono-md text-ink mt-gutter-xs tabular-nums">Sub-40ms global convergence across 18 POPs</p>
+                </div>
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Architecture</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">Implemented hybrid logical clocks and delta-state gossip over QUIC with cryptographic audit logs for every schema mutation.</p>
+                </div>
+                <div>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-panel-lavender text-ink px-gutter-md py-gutter-xs font-label text-label-lg shadow-brutal-sm">
+                    <span>Repository</span>
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Project 4 -->
+            <li class="border-2 border-ink bg-panel-coral shadow-brutal">
+              <button type="button" aria-expanded="false" aria-controls="project-detail-4" onclick="toggleProject(&#39;project-detail-4&#39;, this)" class="w-full text-left group p-gutter-xl flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="mono-md" class="inline-block border-2 border-ink bg-paper text-ink px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">Rust · 2022</span>
+                  <span class="material-symbols-outlined text-title-lg text-ink transition-transform duration-row-hover ease-row-hover group-hover:translate-x-1" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-panel-coral">Scribe CLI</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-panel-coral text-pretty">Zero-dependency terminal documentation and changelog generator.</span>
+              </button>
+              <div id="project-detail-4" hidden class="border-t-2 border-ink bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-md">
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Outcome</span>
+                  <p class="font-mono text-mono-md text-ink mt-gutter-xs tabular-nums">4.2k GitHub stars · 90k+ monthly downloads</p>
+                </div>
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Architecture</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">Parses conventional commit graphs and AST diffs to emit deterministic release notes in Markdown, JSON, or man-page formats.</p>
+                </div>
+                <div>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-panel-coral text-ink px-gutter-md py-gutter-xs font-label text-label-lg shadow-brutal-sm">
+                    <span>Repository</span>
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- About & Technical Stack -->
+      <section id="about" class="w-full border-b-2 border-ink bg-paper">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-4 flex flex-col items-start gap-gutter-sm">
+            <span class="font-mono text-mono-sm uppercase border-2 border-ink bg-panel-mint px-gutter-sm py-gutter-xs">// Background</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink">About</h2>
+          </div>
+
+          <div class="md:col-span-8 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p class="font-body text-body-lg text-ink text-pretty">
+                I spend most of my time at the boundary between storage systems and developer experience—making complex infrastructure feel predictable, fast, and legible.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Over the past eight years I have led core runtime teams, shipped open-source query engines, and designed browser-based observability tools used by thousands of engineers daily. I prefer small teams, clear invariants, and software that ages well.
+              </p>
+            </div>
+
+            <!-- COMPONENT: list-single -->
+            <ul data-component-id="list-single" data-component-type="list" data-component-variant="single-line" class="divide-y-2 divide-ink border-2 border-ink bg-light-surface-container-lowest shadow-brutal">
+              <li class="p-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center">
+                <span data-design-text-token="mono-sm" class="sm:col-span-4 font-mono text-mono-sm uppercase text-light-on-surface-variant">Languages</span>
+                <span data-design-text-token="body-md" class="sm:col-span-8 font-body text-body-md text-ink">Rust, Go, TypeScript, SQL, C</span>
+              </li>
+              <li class="p-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center">
+                <span data-design-text-token="mono-sm" class="sm:col-span-4 font-mono text-mono-sm uppercase text-light-on-surface-variant">Systems</span>
+                <span data-design-text-token="body-md" class="sm:col-span-8 font-body text-body-md text-ink">Distributed Consensus, Storage Engines, WebAssembly, QUIC</span>
+              </li>
+              <li class="p-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center">
+                <span data-design-text-token="mono-sm" class="sm:col-span-4 font-mono text-mono-sm uppercase text-light-on-surface-variant">Interfaces</span>
+                <span data-design-text-token="body-md" class="sm:col-span-8 font-body text-body-md text-ink">Design Systems, Canvas / WebGL2, Accessible Web Apps</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Ledger -->
+      <section id="experience" class="w-full border-b-2 border-ink bg-paper">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-4 flex flex-col items-start gap-gutter-sm">
+            <span class="font-mono text-mono-sm uppercase border-2 border-ink bg-panel-lavender px-gutter-sm py-gutter-xs">// History</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink">Experience</h2>
+          </div>
+
+          <div class="md:col-span-8">
+            <!-- COMPONENT: list-two-line -->
+            <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y-2 divide-ink border-2 border-ink bg-light-surface-container-lowest shadow-brutal">
+              <li class="p-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-baseline">
+                <div class="sm:col-span-4">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-ink tabular-nums">2023—Present</span>
+                </div>
+                <div class="sm:col-span-8 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-ink">Staff Software Engineer, Meridian Data</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Lead architect for the embedded query runtime and streaming ingestion pipeline.</span>
+                </div>
+              </li>
+
+              <li class="p-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-baseline">
+                <div class="sm:col-span-4">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-ink tabular-nums">2020—2023</span>
+                </div>
+                <div class="sm:col-span-8 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-ink">Senior Systems Engineer, Lattice Cloud</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Built multi-region control plane replication and developer CLI tooling.</span>
+                </div>
+              </li>
+
+              <li class="p-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-baseline">
+                <div class="sm:col-span-4">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-ink tabular-nums">2018—2020</span>
+                </div>
+                <div class="sm:col-span-8 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-ink">Software Engineer, Helvetia Labs</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Engineered real-time telemetry visualizers and internal design system primitives.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Band -->
+      <section id="contact" class="w-full bg-paper">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-lg">
+          <div class="border-2 border-ink bg-panel-yellow shadow-brutal-lg p-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-4">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-panel-yellow">Contact</h2>
+            </div>
+
+            <div class="md:col-span-8 flex flex-col gap-gutter-lg">
+              <p class="font-body text-body-lg text-on-panel-yellow max-w-prose text-pretty">
+                Open to technical advisory, architecture reviews, and select engineering collaborations.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <!-- COMPONENT: button-with-icon -->
+                <button id="copy-email-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyEmail()" class="inline-flex items-center justify-center gap-gutter-sm rounded-sm border-2 border-ink bg-light-primary text-light-on-primary shadow-brutal px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:translate-x-0.5 hover:translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">mail</span>
+                  <span id="copy-email-label" data-design-text-token="label-lg">Copy nadia@okafor.dev</span>
+                </button>
+
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-paper text-ink shadow-brutal px-gutter-md py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:translate-x-0.5 hover:translate-y-0.5">
+                  <span>GitHub</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs border-2 border-ink bg-paper text-ink shadow-brutal px-gutter-md py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:translate-x-0.5 hover:translate-y-0.5">
+                  <span>LinkedIn</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Neobrutalist Footer -->
+    <footer class="w-full border-t-2 border-ink bg-paper">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-ink tabular-nums">© 2026 Nadia Okafor</span>
+        <span class="font-mono text-mono-sm text-ink">Zurich · CET (UTC+1)</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleProject(detailId, buttonEl) {
+      var detail = document.getElementById(detailId);
+      if (!detail) return;
+      var isHidden = detail.hasAttribute('hidden');
+      if (isHidden) {
+        detail.removeAttribute('hidden');
+        buttonEl.setAttribute('aria-expanded', 'true');
+      } else {
+        detail.setAttribute('hidden', '');
+        buttonEl.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function copyEmail() {
+      var label = document.getElementById('copy-email-label');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('nadia@okafor.dev').catch(function () {});
+      }
+      if (label) {
+        label.textContent = 'Copied nadia@okafor.dev';
+        setTimeout(function () {
+          label.textContent = 'Copy nadia@okafor.dev';
+        }, 2400);
+      }
+    }
+  </script>
+
+
+</body></html>
