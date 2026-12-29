@@ -27,3 +27,10 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+#project files
+/PLAN.md
+/AGENTS.md
+/RULES.md
+/SKILLS.md
+/stitch_minimal_developer_portfolio

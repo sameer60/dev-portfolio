@@ -24,7 +24,7 @@ export function Header() {
           href="/"
           className="inline-block border-2 border-ink bg-panel-yellow text-on-panel-yellow shadow-brutal-sm px-gutter-md py-gutter-xs font-title text-title-md brutal-interactive focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
         >
-          {profile.name}
+          {profile.shortName}
         </Link>
 
         <div className="hidden lg:flex items-center gap-gutter-sm border-2 border-ink bg-panel-mint text-on-panel-mint px-gutter-md py-gutter-xs">
@@ -49,9 +49,8 @@ export function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className={`font-label text-label-lg text-ink px-gutter-sm py-gutter-xs transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
-                  isActive ? activeClass : item.hoverBg
-                }`}
+                className={`font-label text-label-lg text-ink px-gutter-sm py-gutter-xs transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${isActive ? activeClass : item.hoverBg
+                  }`}
               >
                 {item.label}
               </Link>

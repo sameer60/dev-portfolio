@@ -41,10 +41,6 @@ export const profile = {
       label: "LinkedIn",
       href: "https://linkedin.com/in/sameer-frontend-dev",
     },
-    {
-      label: "Previous Portfolio",
-      href: "https://sameer-frontend-dev.vercel.app/",
-    },
   ],
   otherProfiles: [
     {
